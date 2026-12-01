@@ -1,0 +1,8 @@
+$ python3 --version
+Python 3.12.16
+$ python3 solution/solve.py input.txt   # input.txt = my personal Day 1 input (not republished)
+IDs: 1963 total, 500 unique
+most frequent:  336 (7x), 560 (6x), 784 (6x), 105 (5x), 111 (5x)
+least frequent: 638 (1x), 643 (1x), 813 (2x), 102 (3x), 103 (3x)
+Part 1: 147517440
+Part 2: 333520242

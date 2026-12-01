@@ -1,0 +1,11 @@
+# Never commit personal puzzle inputs or session material.
+input*.txt
+*.session
+.env
+.ctf-secrets.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
