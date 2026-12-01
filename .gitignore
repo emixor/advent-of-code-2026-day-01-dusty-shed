@@ -1,5 +1,7 @@
 # Never commit personal puzzle inputs or session material.
-input*.txt
+# (input-hash.txt is intentionally tracked: it documents the input's
+# SHA-256 without republishing the input itself.)
+input.txt
 *.session
 .env
 .ctf-secrets.env

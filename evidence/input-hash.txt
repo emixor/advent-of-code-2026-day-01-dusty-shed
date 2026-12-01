@@ -1,0 +1,4 @@
+Advent of Code 2026 Day 1 personal input (NOT republished; see writeup.md)
+lines: 1963
+bytes: 7852
+d8cd7216d10786d888a2068a2010f7d6949a33d7229f39e805371534e6550690  day-01/artifacts/input.txt
